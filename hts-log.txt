@@ -1,0 +1,37 @@
+HTTrack3.49-2+htsswf+htsjava launched on Thu, 15 Jan 2026 00:35:10 at https://capturetheflag.withgoogle.com/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://capturetheflag.withgoogle.com/ -O1 "C:\My Web Sites\google ctf" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+00:36:37	Warning: 	File not parsed, looks like binary: capturetheflag.withgoogle.com/third_party/font_unifont/4iCt6KRjYMxQjRFuaCk.woff2
+00:36:49	Warning: 	File not parsed, looks like binary: capturetheflag.withgoogle.com/third_party/font_unifont/4iCt6KRjYMxQjRFuaCw.woff2
+00:36:49	Warning: 	File not parsed, looks like binary: capturetheflag.withgoogle.com/third_party/font_unifont/4iCt6KRjYMxQjRFuaDs.woff2
+00:36:49	Warning: 	File not parsed, looks like binary: capturetheflag.withgoogle.com/third_party/font_unifont/4iCt6KRjYMxQjRFuaDc.woff2
+00:36:49	Warning: 	File not parsed, looks like binary: capturetheflag.withgoogle.com/third_party/font_unifont/4iCt6KRjYMxQjRFuaC0.woff2
+00:36:49	Warning: 	File not parsed, looks like binary: capturetheflag.withgoogle.com/third_party/font_unifont/4iCt6KRjYMxQjRFuaCQ.woff2
+00:36:49	Warning: 	File not parsed, looks like binary: capturetheflag.withgoogle.com/third_party/font_unifont/4iCt6KRjYMxQjRFuaDg.woff2
+00:36:49	Warning: 	File not parsed, looks like binary: capturetheflag.withgoogle.com/third_party/font_unifont/4iCt6KRjYMxQjRFuaCo.woff2
+00:36:49	Warning: 	File not parsed, looks like binary: capturetheflag.withgoogle.com/third_party/font_unifont/4iCt6KRjYMxQjRFuaCU.woff2
+00:36:49	Warning: 	File not parsed, looks like binary: capturetheflag.withgoogle.com/third_party/font_unifont/4iCt6KRjYMxQjRFuaDI.woff2
+00:36:49	Warning: 	File not parsed, looks like binary: capturetheflag.withgoogle.com/third_party/font_unifont/4iCt6KRjYMxQjRFuaAo.woff2
+00:36:49	Warning: 	File not parsed, looks like binary: capturetheflag.withgoogle.com/third_party/font_unifont/4iCt6KRjYMxQjRFuaCs.woff2
+00:36:49	Warning: 	File not parsed, looks like binary: capturetheflag.withgoogle.com/third_party/font_unifont/4iCt6KRjYMxQjRFuaCg.woff2
+00:36:49	Warning: 	File not parsed, looks like binary: capturetheflag.withgoogle.com/third_party/font_unifont/4iCt6KRjYMxQjRFuaDM.woff2
+00:36:49	Warning: 	File not parsed, looks like binary: capturetheflag.withgoogle.com/third_party/font_unifont/4iCt6KRjYMxQjRFuaCI.woff2
+00:36:49	Warning: 	File not parsed, looks like binary: capturetheflag.withgoogle.com/third_party/font_unifont/4iCt6KRjYMxQjRFuaCM.woff2
+00:36:49	Warning: 	File not parsed, looks like binary: capturetheflag.withgoogle.com/third_party/font_unifont/4iCt6KRjYMxQjRFuaCA.woff2
+00:36:49	Warning: 	File not parsed, looks like binary: capturetheflag.withgoogle.com/third_party/font_unifont/4iCt6KRjYMxQjRFuaCc.woff2
+00:36:49	Warning: 	File not parsed, looks like binary: capturetheflag.withgoogle.com/third_party/font_unifont/4iCt6KRjYMxQjRFuaDE.woff2
+00:36:49	Warning: 	File not parsed, looks like binary: capturetheflag.withgoogle.com/third_party/font_unifont/4iCt6KRjYMxQjRFuaDA.woff2
+00:36:49	Warning: 	File not parsed, looks like binary: capturetheflag.withgoogle.com/third_party/font_unifont/4iCt6KRjYMxQjRFuaDQ.woff2
+00:36:49	Warning: 	File not parsed, looks like binary: capturetheflag.withgoogle.com/third_party/font_unifont/4iCt6KRjYMxQjRFuaD8.woff2
+00:36:49	Warning: 	File not parsed, looks like binary: capturetheflag.withgoogle.com/third_party/font_unifont/4iCt6KRjYMxQjRFuaDU.woff2
+00:36:49	Warning: 	File not parsed, looks like binary: capturetheflag.withgoogle.com/third_party/font_unifont/4iCt6KRjYMxQjRFuaD0.woff2
+00:36:49	Error: 	"Not Found" (404) at link capturetheflag.withgoogle.com/third_party/font_unifont/SH-4iCt6KRjYMxQjRFuaDw.woff2 (from capturetheflag.withgoogle.com/third_party/font_unifont/split.css)
+00:36:49	Warning: 	File not parsed, looks like binary: capturetheflag.withgoogle.com/third_party/font_unifont/4iCt6KRjYMxQjRFuaCY.woff2
+
+HTTrack Website Copier/3.49-2 mirror complete in 1 minutes 39 seconds : 44 links scanned, 41 files written (2444299 bytes overall) [2456652 bytes received at 24814 bytes/sec]
+(1 errors, 25 warnings, 0 messages)
